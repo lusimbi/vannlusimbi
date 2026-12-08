@@ -351,3 +351,71 @@ footer {
         transform: none;
     }
 }
+/* ===== Floating flowers and hearts ===== */
+.floating-item {
+    position: fixed;
+    bottom: -60px;
+    z-index: 9999;
+    pointer-events: none;
+    animation-name: floatUp;
+    animation-timing-function: ease-in;
+    animation-fill-mode: forwards;
+}
+
+@keyframes floatUp {
+    0%   { transform: translateY(0) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+}
+
+/* ===== New contact page colours (rose and plum) ===== */
+.contact {
+    background-color: #fff5f7;
+    border-top: 5px solid #d6607a;
+}
+
+.contact h2 {
+    color: #7a2e4d;
+}
+
+.contact-info p {
+    color: #5a2a3d;
+}
+
+.social-links a {
+    color: #d6607a;
+}
+
+.social-links a:hover {
+    color: #7a2e4d;
+}
+
+.contact-form label {
+    color: #7a2e4d;
+}
+
+.contact-form input,
+.contact-form textarea {
+    border: 1px solid #f0c4d0;
+    background-color: #ffffff;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #d6607a;
+    box-shadow: 0 0 6px rgba(214, 96, 122, 0.4);
+}
+
+.contact-form button {
+    background-color: #d6607a;
+    color: #ffffff;
+}
+
+.contact-form button:hover {
+    background-color: #7a2e4d;
+}
+
+#form-status.success {
+    color: #7a2e4d;
+    background-color: #ffe3ea;
+    border-left: 5px solid #d6607a;
+}
