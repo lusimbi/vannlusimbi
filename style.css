@@ -326,6 +326,26 @@ footer {
     .contact {
         padding: 22px;
     }
+    #form-status {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+#form-status.success {
+    color: #2f4a2b;
+    background-color: #e3f0da;
+    padding: 12px;
+    border-radius: 6px;
+    border-left: 5px solid #4f7a3a;
+}
+
+#form-status.error {
+    color: #7a1f1f;
+    background-color: #f8e0e0;
+    padding: 12px;
+    border-radius: 6px;
+    border-left: 5px solid #b33a3a;
+}
 
     .project-img:hover {
         transform: none;
