@@ -68,3 +68,48 @@ if (contactForm) {
         }
     });
 }
+// ===== Interactive map of study areas =====
+const mapElement = document.getElementById("map");
+
+if (mapElement && typeof L !== "undefined") {
+    const map = L.map("map").setView([-0.3, 35.6], 8);
+
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        maxZoom: 18,
+        attribution: "&copy; OpenStreetMap contributors"
+    }).addTo(map);
+
+    const studyAreas = [
+        {
+            name: "Kisumu County",
+            coords: [-0.0917, 34.7680],
+            info: "LULC classification using Sentinel-1 SAR in Google Earth Engine, and tree nursery site suitability analysis in ArcGIS Pro."
+        },
+        {
+            name: "Kericho",
+            coords: [-0.3689, 35.2863],
+            info: "Multi-temporal land cover change analysis in ENVI (1986 to 2026) and climate trends analysis."
+        },
+        {
+            name: "Kakamega County",
+            coords: [0.2827, 34.7519],
+            info: "GIS-based water resource accessibility assessment."
+        },
+        {
+            name: "Murang'a County",
+            coords: [-0.7210, 37.1526],
+            info: "GIS landslide susceptibility modelling."
+        },
+        {
+            name: "Kisii",
+            coords: [-0.6817, 34.7667],
+            info: "Sectoral impact assessment covering water, agriculture and biodiversity."
+        }
+    ];
+
+    studyAreas.forEach(area => {
+        L.marker(area.coords)
+            .addTo(map)
+            .bindPopup("<strong>" + area.name + "</strong><br>" + area.info);
+    });
+}
