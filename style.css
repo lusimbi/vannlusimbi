@@ -440,6 +440,24 @@ footer {
         height: 320px;
     }
 }
+/* ===== CV download button ===== */
+.cv-button {
+    display: inline-block;
+    background-color: #4f7a3a;
+    color: #ffffff;
+    padding: 12px 26px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #c9a24d;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.cv-button:hover {
+    background-color: #2f4a2b;
+    transform: translateY(-2px);
+}
 
 #form-status.success {
     color: #7a2e4d;
