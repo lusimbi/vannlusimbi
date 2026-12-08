@@ -18,8 +18,27 @@ if (footer) {
     footer.textContent = footer.textContent.replace(/\d{4}/, year);
 }
 // ===== Contact form: show message sent =====
+// ===== Contact form: show message sent + flowers and hearts =====
 const contactForm = document.getElementById("contact-form");
 const formStatus = document.getElementById("form-status");
+
+function launchFlowersAndHearts() {
+    const symbols = ["🌸", "🌹", "🌷", "🌼", "💖", "💕", "❤️", "💐"];
+
+    for (let i = 0; i < 40; i++) {
+        const item = document.createElement("span");
+        item.className = "floating-item";
+        item.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+        item.style.left = Math.random() * 100 + "vw";
+        item.style.fontSize = (20 + Math.random() * 28) + "px";
+        item.style.animationDuration = (3 + Math.random() * 3) + "s";
+        item.style.animationDelay = (Math.random() * 1.5) + "s";
+        document.body.appendChild(item);
+
+        // remove each one after it floats away
+        setTimeout(() => item.remove(), 8000);
+    }
+}
 
 if (contactForm) {
     contactForm.addEventListener("submit", async (event) => {
@@ -35,9 +54,10 @@ if (contactForm) {
             });
 
             if (response.ok) {
-                formStatus.textContent = "Thank you! Your message has been sent successfully.";
+                formStatus.textContent = "Thank you! Your message has been sent successfully. 💌";
                 formStatus.className = "success";
                 contactForm.reset();
+                launchFlowersAndHearts();
             } else {
                 formStatus.textContent = "Oops! Something went wrong. Please try again.";
                 formStatus.className = "error";
