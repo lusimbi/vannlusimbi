@@ -7,7 +7,7 @@
 
 body {
     font-family: 'Segoe UI', Arial, sans-serif;
-    background-color: #f6f3ea;
+    background-color: #f0e3d5;
     color: #3a2e1f;
     line-height: 1.7;
 }
@@ -113,7 +113,7 @@ footer {
 .profile h2,
 .about h2,
 .contact h2 {
-    color: #2f4a2b;
+    color: #fcee9d;
     margin-bottom: 20px;
 }
 
@@ -195,7 +195,7 @@ footer {
 }
 
 .project-img:hover {
-    transform: scale(1.02);
+    transform: scale(1.43);
 }
 
 /* ===== Profile Page ===== */
